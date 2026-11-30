@@ -1,0 +1,288 @@
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Segoe UI', cursive, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #7c828d;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f7 0%, #dfe7f1 100%);
+}
+
+main {
+  padding-top: 2.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 1110px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+h1,
+h2 {
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.main-title {
+  font-size: 2rem;
+  margin-bottom: 2.2rem;
+  color: #23272f;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.secondary-title {
+  font-size: 1.45rem;
+  margin-bottom: 1.5rem;
+  color: #3d4451;
+  text-align: center;
+}
+
+.costom-form {
+  padding: 2rem 1.75rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 1.25rem;
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+}
+
+.costom-form::before {
+  content: '';
+  display: block;
+  width: 90%;
+  height: 2rem;
+  position: absolute;
+  left: 5%;
+  top: calc(100% - 0.85rem);
+  border-radius: 1rem;
+  z-index: -1;
+  background-color: #e8eef5;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.costom-form::after {
+  content: '';
+  display: block;
+  width: 80%;
+  height: 2rem;
+  position: absolute;
+  left: 10%;
+  top: calc(100% + 0.15rem);
+  border-radius: 1rem;
+  z-index: -2;
+  background-color: #d6dfe9;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.costom-form .fieldset {
+  padding: 0.5rem 0.75rem 0.75rem;
+  margin-bottom: 1.25rem;
+  border: none;
+  border-radius: 0.75rem;
+}
+
+.costom-form legend {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #525b6a;
+  margin-bottom: 0.5rem;
+}
+
+.costom-form p {
+  margin-bottom: 0.4rem;
+}
+
+.costom-form .label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.6rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.costom-form .label:hover {
+  background-color: #f4f7fb;
+  color: #23272f;
+}
+
+/* Радиокнопки со стрелкой */
+.radio-group input[type='radio'] {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  position: absolute;
+}
+
+.radio-group .pseudo {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 0.65rem;
+  background: url('../images/arrow.png') center / contain no-repeat;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.radio-group input[type='radio']:checked + .pseudo {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.radio-group input[type='radio']:checked ~ .pseudo,
+.radio-group:has(input[type='radio']:checked) {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* Общие стили чекбоксов */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-group .pseudo {
+  margin-right: 0.65rem;
+  flex-shrink: 0;
+}
+
+.checkbox-group input[type='checkbox'] {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  position: absolute;
+}
+
+/* Чекбокс 1: галочка */
+.checkbox-group.type-1 .pseudo {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background: url('../images/check.png') center / contain no-repeat;
+  opacity: 0;
+  transform: scale(0.75);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.checkbox-group.type-1 input[type='checkbox']:checked + .pseudo {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Чекбокс 2: переключатель-тумблер */
+.checkbox-group.type-2 .pseudo {
+  display: inline-block;
+  position: relative;
+  width: 38px;
+  height: 20px;
+  transition: background-color 0.2s ease;
+  border-radius: 999px;
+  background-color: #cbd5e1;
+}
+
+.checkbox-group.type-2 .pseudo::before {
+  content: '';
+  display: inline-block;
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  top: 3px;
+  left: 3px;
+  transition: left 0.2s ease, transform 0.2s ease;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.checkbox-group.type-2 input[type='checkbox']:checked + .pseudo {
+  background-color: #16a34a;
+}
+
+.checkbox-group.type-2 input[type='checkbox']:checked + .pseudo::before {
+  left: 21px;
+}
+
+/* Чекбокс 3: иконка питания */
+.checkbox-group.type-3 .pseudo {
+  display: inline-block;
+  position: relative;
+  width: 22px;
+  height: 22px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  border-radius: 50%;
+  background: url('../images/toggler.png') center / contain no-repeat;
+}
+
+.checkbox-group.type-3 input[type='checkbox']:checked + .pseudo {
+  background-color: #22c55e;
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.55);
+}
+
+.checkbox-group.type-3 .pseudo::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: -1;
+}
+
+.checkbox-group:has(input[type='checkbox']:checked) {
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* Кнопка Send */
+.btn {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  margin-top: 0.5rem;
+  color: #ffffff;
+  background-image: linear-gradient(
+    90deg,
+    #22c55e 0%,
+    #15803d 50%,
+    #22c55e 100%
+  );
+  background-size: 200% auto;
+  background-position: 0 0;
+  transition: background-position 0.25s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  border: none;
+  padding: 0.65rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 0.65rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(21, 128, 61, 0.25);
+}
+
+.btn:hover {
+  background-position: 100% 0;
+  box-shadow: 0 8px 20px rgba(21, 128, 61, 0.35);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}

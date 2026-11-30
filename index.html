@@ -1,19 +1,72 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="ru">
+
 <head>
     <meta charset="UTF-8">
-    <title>ДЗ 3. Git та GitHub</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашнее задание №5</title>
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
-    <h1>Команди термінала та Git</h1>
-    <ul>
-        <li><code>cd [шлях]</code> — перехід у вказану папку</li>
-        <li><code>git clone [url]</code> — клонування репозиторію на комп'ютер</li>
-        <li><code>git status</code> — перевірка стану репозиторію та змінених файлів</li>
-        <li><code>git checkout -b [назва_гілки]</code> — створення та перехід у нову гілку</li>
-        <li><code>git add .</code> — додавання всіх змін до індексу (підготовка до комміту)</li>
-        <li><code>git commit -m "коментар"</code> — збереження змін із описом</li>
-        <li><code>git push origin [назва_гілки]</code> — відправка змін у репозиторій на GitHub</li>
-    </ul>
+    <main>
+        <section class="container">
+            <h1 class="main-title">Форма с использованием псевдоэлементов</h1>
+            <form class="costom-form">
+                <h2 class="secondary-title">Настройки проверки: <br>выбери вариант перед отправкой</h2>
+                <fieldset class="fieldset">
+                    <legend>Уровень проверки</legend>
+                    <p>
+                        <label class="label radio-group">
+                            <input type="radio" name="variant" value="1">
+                            <span class="pseudo"></span>
+                            Базовый
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label radio-group">
+                            <input type="radio" name="variant" value="2">
+                            <span class="pseudo"></span>
+                            Расширенный
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label radio-group">
+                            <input type="radio" name="variant" value="3">
+                            <span class="pseudo"></span>
+                            Полный
+                        </label>
+                    </p>
+                </fieldset>
+                <fieldset class="fieldset">
+                    <legend>Дополнительные параметры</legend>
+                    <p>
+                        <label class="label checkbox-group type-1">
+                            <input type="checkbox" name="additional" value="some">
+                            <span class="pseudo"></span>
+                            Учитывать мелкие замечания
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label checkbox-group type-2">
+                            <input type="checkbox" name="additional" value="other">
+                            <span class="pseudo"></span>
+                            Сохранить копию результата
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label checkbox-group type-3">
+                            <input type="checkbox" name="additional" value="more">
+                            <span class="pseudo"></span>
+                            Активировать уведомления
+                        </label>
+                    </p>
+                </fieldset>
+                <button type="submit" class="btn">Отправить</button>
+            </form>
+        </section>
+    </main>
 </body>
+
 </html>
