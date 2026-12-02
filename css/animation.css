@@ -1,0 +1,35 @@
+.sun {
+  animation: sun-move 16s linear infinite;
+}
+
+.cloud_1 {
+  animation: cloud-move 22s linear infinite;
+}
+
+.cloud_2 {
+  animation: cloud-move 22s linear infinite;
+  animation-delay: -5s;
+}
+
+.cloud_3 {
+  animation: cloud-move 28s linear infinite;
+  animation-delay: -11s;
+}
+
+@keyframes sun-move {
+  0% {
+    transform: translateX(-20vw);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+@keyframes cloud-move {
+  0% {
+    transform: translateX(-30vw);
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
