@@ -1,5 +1,9 @@
 .sun {
-  animation: sun-move 16s linear infinite;
+  animation: sun-move 16s ease-in-out infinite;
+}
+
+.container {
+  animation: day-night 16s linear infinite;
 }
 
 .cloud_1 {
@@ -18,10 +22,40 @@
 
 @keyframes sun-move {
   0% {
-    transform: translateX(-20vw);
+    transform: translate(-15vw, 42vh);
+  }
+  20% {
+    transform: translate(12vw, 12vh);
+  }
+  50% {
+    transform: translate(45vw, -2vh);
+  }
+  80% {
+    transform: translate(78vw, 14vh);
   }
   100% {
-    transform: translateX(100vw);
+    transform: translate(98vw, 44vh);
+  }
+}
+
+@keyframes day-night {
+  0% {
+    background-color: #d8ecf8;
+  }
+  25% {
+    background-color: #bfe3f8;
+  }
+  55% {
+    background-color: #9ba3a8;
+  }
+  75% {
+    background-color: #5c6266;
+  }
+  90% {
+    background-color: #0b0c0e;
+  }
+  100% {
+    background-color: #0b0c0e;
   }
 }
 
