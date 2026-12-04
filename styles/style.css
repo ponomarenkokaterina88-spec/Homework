@@ -163,3 +163,60 @@ body {
   font-size: 13px;
   opacity: 0.85;
 }
+
+/* Планшет */
+@media (max-width: 992px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Моб устройства */
+@media (max-width: 576px) {
+  .top-section {
+    padding: 24px 0 60px;
+  }
+
+  .nav-list {
+    gap: 14px 20px;
+    margin-bottom: 48px;
+  }
+
+  .nav-list a {
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .btn {
+    padding: 14px 24px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .about,
+  .process {
+    padding: 56px 0;
+  }
+
+  .about h2,
+  .process h2 {
+    font-size: 24px;
+  }
+
+  .stats {
+    padding: 44px 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 16px;
+  }
+
+  .video-box {
+    min-height: auto;
+  }
+}
